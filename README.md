@@ -81,8 +81,5 @@ Java console app using OOP: an abstract `Employee` class with `Manager`, `SalesP
   <img align="top" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=Hebaa-Hassan&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&card_width=400&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=10">
   <img align="top" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Hebaa-Hassan&card_width=400&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&border_radius=10">
 </p>
-<p align="center">
-  <img alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Hebaa-Hassan&layout=compact&card_width=804&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=10">
-</p>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2A4A,100:1E4E8C&height=4">
