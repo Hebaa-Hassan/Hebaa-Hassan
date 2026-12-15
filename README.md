@@ -13,10 +13,13 @@
 
 ## 💫 About Me
 
-- 👩‍💻 **Software Quality Assurance Engineer** passionate about building high-quality software products.
-- 🔍 Specialized in **Manual Testing**, **API Testing**, and **Database Validation (SQL)**.
-- ⚡ Experienced in **Test Automation** using **Java**, **Selenium WebDriver**, **TestNG**, and **Maven**.
-- 🐞 Enthusiastic about finding bugs before users do and optimizing testing workflows!
+Software Quality Assurance Engineer with hands-on experience in manual, API and database testing, and in building UI test automation with Java, Selenium WebDriver and TestNG. I focus on catching issues early, reporting them clearly, and keeping test suites easy to maintain.
+
+- 🔍 **Manual Testing:** writing and executing test cases, and reporting bugs with clear steps to reproduce
+- 🔗 **API Testing:** validating endpoints, status codes and response data
+- 🗄️ **Database Validation:** verifying data integrity with SQL queries
+- ⚙️ **Test Automation:** Java, Selenium WebDriver, TestNG and Maven, using the Page Object Model with Allure reports
+- 🎯 **Goal:** finding bugs before users do and continuously improving the testing workflow
 
 <br>
 
