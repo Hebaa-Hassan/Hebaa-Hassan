@@ -13,13 +13,20 @@
 
 ## 💫 About Me
 
-Software Quality Assurance Engineer with hands-on experience in manual, API and database testing, and in building UI test automation with Java, Selenium WebDriver and TestNG. I focus on catching issues early, reporting them clearly, and keeping test suites easy to maintain.
+I'm a **Software Quality Assurance Engineer** with hands-on experience in manual, API and database testing, and in building UI test automation with Java and Selenium. I focus on catching issues early, reporting them clearly, and keeping test suites easy to maintain.
 
-- 🔍 **Manual Testing:** writing and executing test cases, and reporting bugs with clear steps to reproduce
-- 🔗 **API Testing:** validating endpoints, status codes and response data
-- 🗄️ **Database Validation:** verifying data integrity with SQL queries
-- ⚙️ **Test Automation:** Java, Selenium WebDriver, TestNG and Maven, using the Page Object Model with Allure reports
-- 🎯 **Goal:** finding bugs before users do and continuously improving the testing workflow
+```java
+public class HebaHassan {
+
+    String   role       = "Software Quality Assurance Engineer";
+
+    String[] testing    = { "Manual Testing", "API Testing", "Database Validation (SQL)" };
+    String[] automation = { "Java", "Selenium WebDriver", "TestNG", "Maven" };
+    String[] practices  = { "Page Object Model", "Allure Reports" };
+
+    String   goal       = "Find bugs before users do, and keep improving the testing workflow";
+}
+```
 
 <br>
 
