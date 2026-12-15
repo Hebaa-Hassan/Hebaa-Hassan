@@ -9,6 +9,8 @@
   <a href="mailto:heba00537@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+<br>
+
 ## 💫 About Me
 
 - 👩‍💻 **Software Quality Assurance Engineer** passionate about building high-quality software products.
@@ -16,39 +18,43 @@
 - ⚡ Experienced in **Test Automation** using **Java**, **Selenium WebDriver**, **TestNG**, and **Maven**.
 - 🐞 Enthusiastic about finding bugs before users do and optimizing testing workflows!
 
+<br>
+
 ## 💻 Tech Stack
 
-<p align="center"><b>Testing & Automation</b></p>
 <p align="center">
+  <b>Testing & Automation</b><br>
   <img alt="Selenium" src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white">
   <img alt="TestNG" src="https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge">
   <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge">
   <img alt="Apache Maven" src="https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white">
 </p>
 
-<p align="center"><b>Languages</b></p>
 <p align="center">
+  <b>Languages</b><br>
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
 </p>
 
-<p align="center"><b>Web & Databases</b></p>
 <p align="center">
+  <b>Web & Databases</b><br>
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 </p>
 
-<p align="center"><b>Tools & Cloud</b></p>
 <p align="center">
+  <b>Tools & Cloud</b><br>
   <img alt="Git" src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white">
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-0072C6?style=for-the-badge">
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik01LjQ4MyAyMS4zSDI0TDE0LjAyNSA0LjAxM2wtMy4wMzggOC4zNDcgNS44MzYgNi45MzhMNS40ODMgMjEuM3pNMTMuMjMgMi43TDYuMTA1IDguNjc3IDAgMTkuMjUzaDUuNTA1di4wMTRMMTMuMjMgMi43eiIvPjwvc3ZnPg%3D%3D&logoColor=white">
   <img alt="Firebase" src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white">
   <img alt="Sentry" src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white">
 </p>
+
+<br>
 
 ## 🚀 Projects
 
@@ -60,14 +66,16 @@ UI test automation for the EYouth e-learning platform using the Page Object Mode
 Java console app using OOP: an abstract `Employee` class with `Manager`, `SalesPerson` and `Intern` subclasses, each with its own salary calculation.<br>
 `Java` `OOP`
 
+<br>
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img align="top" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=Hebaa-Hassan&theme=dark&show_icons=true&custom_title=GitHub%20Stats&hide_border=false&count_private=false">
-  <img align="top" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Hebaa-Hassan&theme=dark&hide_border=false&layout=compact">
+  <img align="top" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=Hebaa-Hassan&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&card_width=400&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=10">
+  <img align="top" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Hebaa-Hassan&card_width=400&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&border_radius=10">
 </p>
 <p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Hebaa-Hassan&theme=dark&hide_border=false">
+  <img alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Hebaa-Hassan&layout=compact&card_width=804&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=10">
 </p>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2A4A,100:1E4E8C&height=4">
